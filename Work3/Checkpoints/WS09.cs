@@ -1,0 +1,21 @@
+using System;
+
+namespace Chapter03Workshop
+{
+    internal class Program
+    {
+        private static void Main(string[] args)
+        {
+            int size = 3;
+            for (int row = 1; row <= size; row++)
+            {
+                for (int column = 1; column <= size; column++)
+                {
+                    Console.Write($"{row * column,4}");
+                }
+
+                Console.WriteLine();
+            }
+        }
+    }
+}

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Checkpoint)' != ''">
+    <OutputPath>bin/$(Configuration)/checkpoints/$(Checkpoint)/</OutputPath>
+    <IntermediateOutputPath>obj/$(Configuration)/checkpoints/$(Checkpoint)/</IntermediateOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(Checkpoint)' != ''">
+    <Compile Remove="Program.cs" />
+    <Compile Include="../Checkpoints/$(Checkpoint).cs" Link="Program.cs" />
+  </ItemGroup>
+</Project>
