@@ -25,7 +25,7 @@ dotnet run --project Work2/Chapter02Workshop --property:Checkpoint=Discount
 | W09–W10 | แสดงรายงานยอดซื้อฉบับสมบูรณ์ | [06 — Product Summary](screenshots/06-final-report.png) |
 | W11 | ทดสอบข้อมูลถูกต้องและผิดเงื่อนไข | [07 — กรณีปกติ](screenshots/07-tests-valid.png) · [08 — กรณีข้อมูลผิด](screenshots/08-tests-invalid.png) |
 
-ภาพแสดงคำสั่งและผลจากการรันโปรแกรมจริงพร้อมข้อมูลที่ป้อน โดยเก็บภาพจากหน้าที่จัดบันทึกการรันให้อ่านง่าย
+ภาพจับจากหน้าต่าง Visual Studio Code Insiders บน Windows ระหว่างรันโปรแกรมจริงด้วย .NET 10 โค้ด C# อยู่ด้านซ้ายและผลในแผง Terminal อยู่ด้านขวา ข้อความสีเหลืองคือข้อมูลทดสอบที่สคริปต์ป้อนให้โปรแกรม
 
 ## ผลทดสอบตามโจทย์
 

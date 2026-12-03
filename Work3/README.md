@@ -32,8 +32,8 @@ dotnet run --project Work3/Chapter03Workshop --property:Checkpoint=WS01
 | WS10 | สรุปคะแนนกลุ่มและให้ป้อนคะแนนเดิมใหม่เมื่อข้อมูลผิด | [12 — Class summary](screenshots/12-ws10-summary.png) |
 | WS10 | สร้างตารางผลคูณและตรวจขนาด | [13 — Number table](screenshots/13-ws10-table.png) |
 | WS10 | ค้นหา ID และแสดง ID เลขคี่ | [14 — Search and odd IDs](screenshots/14-ws10-search.png) |
-| WS10 | ทดสอบทุกเมนูต่อเนื่องในโปรแกรมเดียว | [15 — End-to-end](screenshots/15-ws10-end-to-end.png) |
+| WS10 | ทดสอบทุกเมนูต่อเนื่องในโปรแกรมเดียว | [เริ่ม](screenshots/15-ws10-end-to-end-start.png) · [ช่วงกลาง](screenshots/15-ws10-end-to-end-middle.png) · [จบ](screenshots/15-ws10-end-to-end.png) |
 
-ภาพแสดงคำสั่งและผลจากการรันโปรแกรมจริงพร้อมข้อมูลที่ป้อน โดยเก็บภาพจากหน้าที่จัดบันทึกการรันให้อ่านง่าย ภาพ WS08 และ WS09 มีการทดลองเปลี่ยนค่าเป้าหมายและขนาดตารางตามโจทย์
+ภาพจับจากหน้าต่าง Visual Studio Code Insiders บน Windows ระหว่างรันโปรแกรมจริงด้วย .NET 10 โค้ด C# อยู่ด้านซ้ายและผลในแผง Terminal อยู่ด้านขวา ข้อความสีเหลืองคือข้อมูลทดสอบที่สคริปต์ป้อนให้โปรแกรม ภาพ WS08 และ WS09 มีการทดลองเปลี่ยนค่าเป้าหมายและขนาดตารางตามโจทย์
 
 ตัวอย่าง WS10 เมื่อรับคะแนน 80, 49 และ 70 ได้คะแนนรวม 199 ค่าเฉลี่ย 66.33 ผ่าน 2 คน และไม่ผ่าน 1 คน
